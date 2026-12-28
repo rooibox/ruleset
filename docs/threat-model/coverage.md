@@ -2,7 +2,7 @@
 
 Maps each threat-model scenario to the Wazuh rule(s) (or other detective/preventive
 control) that cover it. Scenario text lives only in the per-section files in this
-directory ([S1](s1-internet-edge.md)–[S5](s5-server-infrastructure.md)); this file is
+directory ([S1](s1-internet-edge/)–[S5](s5-server-infrastructure/)); this file is
 the link between "what we test" and "what fires."
 
 Status values: `✅ covered` · `🟡 partial` · `⛔ not covered` · `n/a` (passive/audit-only

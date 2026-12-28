@@ -4,11 +4,11 @@ A vendor-representative reference set of penetration-testing scenarios for ISP /
 networks, used as the basis for building open-source threat descriptions and detection
 content. **34 scenarios** across **5 perimeter boundaries**:
 
-- [S1 — Internet Edge / Upstream](s1-internet-edge.md) (1.1–1.5)
-- [S2 — Core / Distribution](s2-core-distribution.md) (2.1–2.5)
-- [S3 — Access Layer: GPON + Wireless](s3-access-layer.md) (3.1–3.6)
-- [S4 — Subscriber Boundary: CPE / IoT](s4-subscriber-boundary.md) (4.1–4.7)
-- [S5 — Server Infrastructure: AAA / Web / DNS / Monitoring](s5-server-infrastructure.md) (5.1–5.11)
+- [S1 — Internet Edge / Upstream](s1-internet-edge/) (1.1–1.5)
+- [S2 — Core / Distribution](s2-core-distribution/) (2.1–2.5)
+- [S3 — Access Layer: GPON + Wireless](s3-access-layer/) (3.1–3.6)
+- [S4 — Subscriber Boundary: CPE / IoT](s4-subscriber-boundary/) (4.1–4.7)
+- [S5 — Server Infrastructure: AAA / Web / DNS / Monitoring](s5-server-infrastructure/) (5.1–5.11)
 
 **Tooling (representative, open-source):** nmap/masscan, nuclei, Hexstrike-AI (agentic
 scanning on Kali + MCP), hping3/Scapy, Hydra, Burp/sqlmap, tcpdump. Findings can be
@@ -52,11 +52,11 @@ duplicating scenario text.
 
 | Section | Boundary | Scenarios | Flagship |
 |---|---|---|---|
-| [S1](s1-internet-edge.md) | Internet Edge / Upstream | 1.1–1.5 | 1.2 Management Plane Exposure from WAN |
-| [S2](s2-core-distribution.md) | Core / Distribution (RouterOS) | 2.1–2.5 | 2.1 Winbox Unauth Credential Disclosure (CVE-2018-14847) |
-| [S3](s3-access-layer.md) | Access Layer (GPON + Wireless) | 3.1–3.6 | 3.6 GPON L2 Isolation & VLAN Segmentation |
-| [S4](s4-subscriber-boundary.md) | Subscriber Boundary (CPE / IoT) | 4.1–4.7 | 4.3 Malicious Subscriber → Lateral Access to ISP Infrastructure |
-| [S5](s5-server-infrastructure.md) | Server Infrastructure (AAA/Web/DNS/Monitoring) | 5.1–5.11 | 5.1 RADIUS Shared Secret & Blast-RADIUS |
+| [S1](s1-internet-edge/) | Internet Edge / Upstream | 1.1–1.5 | 1.2 Management Plane Exposure from WAN |
+| [S2](s2-core-distribution/) | Core / Distribution (RouterOS) | 2.1–2.5 | 2.1 Winbox Unauth Credential Disclosure (CVE-2018-14847) |
+| [S3](s3-access-layer/) | Access Layer (GPON + Wireless) | 3.1–3.6 | 3.6 GPON L2 Isolation & VLAN Segmentation |
+| [S4](s4-subscriber-boundary/) | Subscriber Boundary (CPE / IoT) | 4.1–4.7 | 4.3 Malicious Subscriber → Lateral Access to ISP Infrastructure |
+| [S5](s5-server-infrastructure/) | Server Infrastructure (AAA/Web/DNS/Monitoring) | 5.1–5.11 | 5.1 RADIUS Shared Secret & Blast-RADIUS |
 
 ---
 
