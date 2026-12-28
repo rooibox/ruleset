@@ -2,13 +2,18 @@
 
 A vendor-representative reference set of penetration-testing scenarios for ISP / WISP
 networks, used as the basis for building open-source threat descriptions and detection
-content. **34 scenarios** across **5 perimeter boundaries**:
+content. **35 scenarios** across **5 perimeter boundaries**:
 
 - [S1 — Internet Edge / Upstream](s1-internet-edge/) (1.1–1.5)
 - [S2 — Core / Distribution](s2-core-distribution/) (2.1–2.5)
 - [S3 — Access Layer: GPON + Wireless](s3-access-layer/) (3.1–3.6)
 - [S4 — Subscriber Boundary: CPE / IoT](s4-subscriber-boundary/) (4.1–4.7)
-- [S5 — Server Infrastructure: AAA / Web / DNS / Monitoring](s5-server-infrastructure/) (5.1–5.11)
+- [S5 — Server Infrastructure: AAA / Web / DNS / Monitoring](s5-server-infrastructure/) (5.1–5.12)
+
+**Web applications** (ACS, billing, customer portal, NMS, network documentation / IPAM)
+share one methodology: the [Web-App Test Profile](webapp-profile.md) — WA-0 version →
+WA-3 access control ("rogue admin") → WA-5 CVE — with per-app parameters in
+[webapps/](webapps/).
 
 **Tooling (representative, open-source):** nmap/masscan, nuclei, Hexstrike-AI (agentic
 scanning on Kali + MCP), hping3/Scapy, Hydra, Burp/sqlmap, tcpdump. Findings can be
@@ -56,7 +61,7 @@ duplicating scenario text.
 | [S2](s2-core-distribution/) | Core / Distribution (RouterOS) | 2.1–2.5 | 2.1 Winbox Unauth Credential Disclosure (CVE-2018-14847) |
 | [S3](s3-access-layer/) | Access Layer (GPON + Wireless) | 3.1–3.6 | 3.6 GPON L2 Isolation & VLAN Segmentation |
 | [S4](s4-subscriber-boundary/) | Subscriber Boundary (CPE / IoT) | 4.1–4.7 | 4.3 Malicious Subscriber → Lateral Access to ISP Infrastructure |
-| [S5](s5-server-infrastructure/) | Server Infrastructure (AAA/Web/DNS/Monitoring) | 5.1–5.11 | 5.1 RADIUS Shared Secret & Blast-RADIUS |
+| [S5](s5-server-infrastructure/) | Server Infrastructure (AAA/Web/DNS/Monitoring) | 5.1–5.12 | 5.1 RADIUS Shared Secret & Blast-RADIUS |
 
 ---
 

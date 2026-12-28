@@ -17,3 +17,8 @@
 - [5.9 — Monitoring / NMS Security (e.g. Zabbix)](5.9-monitoring-nms-security-e-g-zabbix.md)
 - [5.10 — SSH Brute Force & Known Server CVEs (KEV-prioritised)](5.10-ssh-brute-force-and-known-server-cves-kev-prioritised.md)
 - [5.11 — Admin Panel & NMS Web-Application Security (SQLi / auth-bypass / RCE)](5.11-admin-panel-and-nms-web-application-security-sqli-auth-bypass-rce.md)
+- [5.12 — Network Documentation / IPAM (e.g. NetBox) Web-App Security](5.12-netbox-network-documentation-web-app-security.md)
+
+> **Web applications** (5.4–5.9, 5.11, 5.12) share one methodology — the
+> [Web-App Test Profile](../webapp-profile.md) (WA-0 version → WA-3 access control /
+> "rogue admin" → WA-5 CVE). Each app's parameters live in a [target card](../webapps/).

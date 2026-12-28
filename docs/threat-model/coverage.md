@@ -66,6 +66,7 @@ scenario, no detection rule expected).
 | 5.9 | Monitoring / NMS Security (Zabbix) | | ⛔ | |
 | 5.10 | SSH Brute Force & Known Server CVEs (KEV-prioritised) | | ⛔ | |
 | 5.11 | Admin Panel & NMS Web-Application Security (SQLi / auth-bypass / RCE) | | ⛔ | |
+| 5.12 | Network Documentation / IPAM (NetBox) Web-App Security | | ⛔ | |
 
 ---
 
